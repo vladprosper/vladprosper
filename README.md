@@ -8,6 +8,20 @@ I explore how enterprises can delegate work to AI while keeping control of decis
 
 [LinkedIn](https://www.linkedin.com/in/vlads/) · [The Sovereign AI Enterprise](https://thesovereignai.substack.com) · [GitHub projects](https://github.com/vladprosper?tab=repositories)
 
+## Featured project · Agent Recovery Lab
+
+### [Beyond the Kill Switch: Which Work Can Restart?](https://github.com/vladprosper/agent-recovery-lab/blob/64f091854e71c7aee6d4183c72323ca88a08ae8b/paper/Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf)
+
+An AI agent has been stopped after issuing an unconfirmed warehouse instruction. Can the business safely continue processing other orders without retrying the original transaction or releasing its reservations?
+
+In one designed 60-order fulfillment scenario, selective recovery dispatched **56 legitimate orders by the deadline**, versus **12 under global suspension**, with no detected unauthorized shipments in either run. A separate experiment found that renewing an agent's authorization alone did not prevent shipments using stale business approvals. These are deterministic synthetic experiments, not production measurements or a general safety guarantee.
+
+[![Matched synthetic fulfillment outcomes](https://github.com/vladprosper/agent-recovery-lab/blob/64f091854e71c7aee6d4183c72323ca88a08ae8b/figures/fulfillment-outcomes.svg?raw=true)](https://github.com/vladprosper/agent-recovery-lab)
+
+[Read the public working paper v0.2 (PDF)](https://github.com/vladprosper/agent-recovery-lab/blob/64f091854e71c7aee6d4183c72323ca88a08ae8b/paper/Beyond_the_Kill_Switch_Working_Paper_v0.2.pdf) · [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab) · [Reproduce the experiments](https://github.com/vladprosper/agent-recovery-lab/blob/64f091854e71c7aee6d4183c72323ca88a08ae8b/docs/reproduction.md) · [Claim-to-evidence register](https://github.com/vladprosper/agent-recovery-lab/blob/64f091854e71c7aee6d4183c72323ca88a08ae8b/docs/claim-evidence.md)
+
+Independent, non-peer-reviewed working paper, December 15, 2026. Simulation code is MIT-licensed; the paper and supporting research material remain copyrighted.
+
 ## Projects you can explore
 
 ### [Mission Control](https://github.com/vladprosper/mission-control-demo) — traceable AI-assisted work
