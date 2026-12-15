@@ -14,7 +14,7 @@ I explore how enterprises can delegate work to AI while keeping control of decis
 
 An AI agent has been stopped after issuing an unconfirmed warehouse instruction. Can the business safely continue processing other orders without retrying the original transaction or releasing its reservations?
 
-In one designed 60-order fulfillment scenario, selective recovery dispatched **56 legitimate orders by the deadline**, versus **12 under global suspension**, with no detected unauthorized shipments in either run. A separate experiment found that renewing an agent's authorization alone did not prevent shipments using stale business approvals. These are deterministic synthetic experiments, not production measurements or a general safety guarantee.
+In one designed 60-order fulfillment scenario, selective recovery dispatched **56 legitimate orders by the deadline**, versus **12 under global suspension**, with no detected unauthorized shipments in either run. A separate experiment found that renewing an agent's authorization alone did not prevent shipments using stale business approvals.
 
 [![Matched synthetic fulfillment outcomes](https://github.com/vladprosper/agent-recovery-lab/blob/64f091854e71c7aee6d4183c72323ca88a08ae8b/figures/fulfillment-outcomes.svg?raw=true)](https://github.com/vladprosper/agent-recovery-lab)
 
