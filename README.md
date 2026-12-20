@@ -24,13 +24,24 @@ Independent, non-peer-reviewed working paper, December 15, 2026. Simulation code
 
 ## Featured project · Local AI Benchmark
 
-### [Which local AI model fits the job?](https://github.com/vladprosper/local-ai-benchmark)
+### [Would you accept this answer?](https://vladprosper.github.io/local-ai-benchmark/)
 
-I tested **five local AI models on the same Mac**. Qwen3.5 9B passed all six reference trials and missed at least one requirement on every refund trial.
+I tested **five local AI models on the same Mac**. Only 11 of 75 replies passed every check. Another 12 had the right values and citations but missed the required format. If a person is reading the answer, would you count them?
+
+**[Try the interactive dashboard →](https://vladprosper.github.io/local-ai-benchmark/)** · Change the rules, compare all five models and inspect the replies. No installation required.
+
+[![Interactive dashboard comparing five models. Allowing other formats raises the total from 11 to 23 accepted replies.](https://github.com/vladprosper/local-ai-benchmark/blob/690e4327388f0a375302c3a3f9c1f12633a55693/examples/dashboard.svg?raw=true)](https://vladprosper.github.io/local-ai-benchmark/)
+
+Select **Refunds** to compare just that job. Qwen3.5 9B passed all six reference trials and missed at least one requirement on every refund trial.
+
+<details>
+<summary>See the $82 refund example and all 75 original trials</summary>
 
 The customer wants **$82** back. With a $70 limit, a director has to review the request. Qwen3.5 4B passed that test twice. With a $90 limit, the refund qualifies for automatic approval. Ministral 3 3B passed that one twice.
 
 [![Each circle is one trial. Qwen3.5 9B passed all six reference trials. Qwen3.5 4B and Ministral 3 3B each passed two different refund trials. Dollar signs are illustrative.](https://github.com/vladprosper/local-ai-benchmark/blob/54f1dc84f62771b88f4415095984cbe73f720cc0/examples/trials.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md)
+
+</details>
 
 ### Why I’d try IBM Granite first for cited research
 
