@@ -12,7 +12,7 @@ I explore how enterprises can delegate work to AI while keeping control of decis
 | --- | --- |
 | [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab) | Which work can safely restart after an agent fails? |
 | [Local AI Benchmark](https://github.com/vladprosper/local-ai-benchmark) | Which model should I choose for this job? |
-| [AI Upgrade Lab](#ai-upgrade-lab) · *Planned* | What happens to organizational experience when I upgrade? |
+| [AI Upgrade Lab](https://github.com/vladprosper/ai-upgrade-lab) | What happens to organizational experience when I upgrade? |
 | [WXO Bob Starter](https://github.com/vladprosper/wxo-bob-starter) | How do I build and evaluate a working enterprise agent? |
 | [Future judge evaluation project](#future-judge-evaluation-project) · *Research idea* | Can I trust the system evaluating my AI? |
 | [Mission Control](https://github.com/vladprosper/mission-control-demo) | How do I know which project updates are still current? |
@@ -64,6 +64,18 @@ Replay **75 recorded responses** from the Fieldbook 4.3 sample offline, or run y
 
 [Try Local AI Benchmark](https://github.com/vladprosper/local-ai-benchmark) · [Reproduce the benchmark](https://github.com/vladprosper/local-ai-benchmark/blob/main/REPRODUCING.md) · [Compare results by job](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md) · [See the Mac architecture](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/mac-architecture.svg) · [Check the method](https://github.com/vladprosper/local-ai-benchmark/blob/main/METHOD.md)
 
+## Featured project · AI Upgrade Lab
+
+### [Would you keep your team’s checklist after an AI upgrade?](https://vladprosper.github.io/ai-upgrade-lab/)
+
+A customer already got a refund. The bank still shows an open dispute. One model closes the duplicate. Its replacement sends it to an analyst. Both pass **9 of 12 cases**.
+
+[![Scripted refund example. Two decisions improve and two regress while the score stays the same. Open the interactive demo.](https://raw.githubusercontent.com/vladprosper/ai-upgrade-lab/main/examples/changes.svg)](https://vladprosper.github.io/ai-upgrade-lab/)
+
+In this **scripted example**, select **R07** to see why the refund history matters. Compare it with **R05**, where the dispute really should put the refund on hold. Then try the same cases with a general reminder or the team’s checklist.
+
+[Explore the demo](https://vladprosper.github.io/ai-upgrade-lab/) · [Run two local models](https://github.com/vladprosper/ai-upgrade-lab) · [Review the scoring](https://github.com/vladprosper/ai-upgrade-lab/blob/main/METHOD.md)
+
 ## Projects you can explore
 
 ### [Mission Control](https://github.com/vladprosper/mission-control-demo) — traceable AI-assisted work
@@ -87,10 +99,6 @@ A synthetic bill shows why valid JSON can still be wrong. The sample response pu
 The offline utilities do not require model access. Live workflows require authorized environments and credentials; the walkthroughs and synthetic checks are not production validation.
 
 ## What I’m exploring next
-
-### AI Upgrade Lab
-
-**Planned.** When a team corrects an AI’s mistakes, which lessons are worth carrying into the next model? I plan to give both models the same fresh cases, with and without the team’s checklist, and show where it helps and where it introduces new errors.
 
 ### Future judge evaluation project
 
