@@ -26,9 +26,11 @@ Independent, non-peer-reviewed working paper, December 15, 2026. Simulation code
 
 ### [Which local model would you trust with a refund?](https://github.com/vladprosper/local-ai-benchmark)
 
-I tested **five local AI models on the same Mac**. Qwen3.5 9B passed all six reference trials. On the two refund questions, it missed at least one requirement in every trial.
+I tested **five local AI models on the same Mac**. Two models tied on refunds, but they passed on different questions. Qwen3.5 4B passed twice when a refund of 82 needed review. Ministral 3 3B passed twice when the same amount qualified for automatic approval.
 
-[![Five local models plotted by median response time and full passes. Gemma 4 E2B was fastest at 0.35 seconds. Qwen3.5 9B had the most full passes, seven of fifteen.](https://github.com/vladprosper/local-ai-benchmark/blob/2a362fcf070b6accbe1aa3c7f11bb6739b7b86cf/examples/model-plot.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md)
+[![Each circle represents one trial. Qwen3.5 9B passed all six reference trials and one invoice trial. Qwen3.5 4B and Ministral 3 3B each passed two refund trials under different limits.](https://github.com/vladprosper/local-ai-benchmark/blob/e366ec60c4d4e9bd6da8168170538ec23cdb27d5/examples/trials.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md)
+
+**IBM’s Granite 4.1 3B** led my earlier Fieldbook 2.0 benchmark. Here it found the right bin, shelf, key number and source three times, each in under 0.4 seconds. [Why did all three miss the full pass?](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md#what-granite-got-right)
 
 Replay **75 recorded responses** to five synthetic tasks offline, or run the kit on your own questions with Ollama. Inspect the values, citations, format and timing separately.
 
