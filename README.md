@@ -33,7 +33,7 @@ Independent, non-peer-reviewed working paper, December 15, 2026. Simulation code
 
 ## Featured project · Local AI Benchmark
 
-### [Would you accept this answer?](https://vladprosper.github.io/local-ai-benchmark/)
+### [Which model fits the job?](https://vladprosper.github.io/local-ai-benchmark/)
 
 I tested **five local AI models on the same Mac**. Only 11 of 75 replies passed every check. Another 12 had the right values and citations but missed the required format. If a person is reading the answer, would you count them?
 
@@ -66,15 +66,17 @@ Replay **75 recorded responses** from the Fieldbook 4.3 sample offline, or run y
 
 ## Featured project · AI Upgrade Lab
 
-### [Would you keep your team’s checklist after an AI upgrade?](https://vladprosper.github.io/ai-upgrade-lab/)
+### [Same score. Eight different outcomes.](https://vladprosper.github.io/ai-upgrade-lab/)
 
-A customer already got a refund. The bank still shows an open dispute. One model closes the duplicate. Its replacement sends it to an analyst. Both pass **9 of 12 cases**.
+I gave IBM Granite 4.1 3B and Qwen3.5 4B the same 12 synthetic refund cases. With generic advice, both scored **7/12**. If I switched from Granite to Qwen, I’d fix four mistakes and introduce four others.
 
-[![Scripted refund example. Two decisions improve and two regress while the score stays the same. Open the interactive demo.](https://raw.githubusercontent.com/vladprosper/ai-upgrade-lab/main/examples/changes.svg)](https://vladprosper.github.io/ai-upgrade-lab/)
+[![Recorded results with generic advice. Granite alone passed four cases, Qwen alone passed four, both passed three and both missed one. Open the interactive comparison.](https://github.com/vladprosper/ai-upgrade-lab/blob/2c013faeadd225c13c812a6fd56e82702a8f1557/examples/recorded.svg?raw=true)](https://vladprosper.github.io/ai-upgrade-lab/)
 
-In this **scripted example**, select **R07** to see why the refund history matters. Compare it with **R05**, where the dispute really should put the refund on hold. Then try the same cases with a general reminder or the team’s checklist.
+**Granite got the $44 keyboard refund right on all nine attempts.** The customer qualified on day 30 because the return window started at delivery. Across all 36 combinations of case and prompt, Granite repeated the same choice on all three tries. That consistency also made its mistakes easy to spot. On **R09**, both models missed the need to hold a refund when the shipping cost was unknown.
 
-[Explore the demo](https://vladprosper.github.io/ai-upgrade-lab/) · [Run two local models](https://github.com/vladprosper/ai-upgrade-lab) · [Review the scoring](https://github.com/vladprosper/ai-upgrade-lab/blob/main/METHOD.md)
+[**Explore the 216 recorded replies →**](https://vladprosper.github.io/ai-upgrade-lab/) · [Run the kit](https://github.com/vladprosper/ai-upgrade-lab) · [Check the evidence](https://github.com/vladprosper/ai-upgrade-lab/blob/main/RESULTS.md)
+
+Switch to **Team checklist**. Granite passed 9 of 12 and Qwen passed 10. Both gained three cases over policy alone, but only one improvement overlapped.
 
 ## Projects you can explore
 
