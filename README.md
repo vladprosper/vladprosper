@@ -8,6 +8,15 @@ I explore how enterprises can delegate work to AI while keeping control of decis
 
 [LinkedIn](https://www.linkedin.com/in/vlads/) · [The Sovereign AI Enterprise](https://thesovereignai.substack.com) · [GitHub projects](https://github.com/vladprosper?tab=repositories)
 
+| Project | Enterprise question |
+| --- | --- |
+| [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab) | Which work can safely restart after an agent fails? |
+| [Local AI Benchmark](https://github.com/vladprosper/local-ai-benchmark) | Which model should I choose for this job? |
+| [AI Upgrade Lab](#ai-upgrade-lab) · *Planned* | What happens to organizational experience when I upgrade? |
+| [WXO Bob Starter](https://github.com/vladprosper/wxo-bob-starter) | How do I build and evaluate a working enterprise agent? |
+| [Future judge evaluation project](#future-judge-evaluation-project) · *Research idea* | Can I trust the system evaluating my AI? |
+| [Mission Control](https://github.com/vladprosper/mission-control-demo) | How do I know which project updates are still current? |
+
 ## Featured project · Agent Recovery Lab
 
 ### [Beyond the Kill Switch: Which Work Can Restart?](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf)
@@ -76,6 +85,16 @@ A synthetic bill shows why valid JSON can still be wrong. The sample response pu
 [Build with Bob](https://github.com/vladprosper/wxo-bob-starter/blob/main/prompts/README.md) · [Evaluation kit](https://github.com/vladprosper/wxo-bob-starter/blob/main/docs/EVALUATION.md) · [Readiness guide](https://github.com/vladprosper/wxo-bob-starter/blob/main/docs/READINESS.md)
 
 The offline utilities do not require model access. Live workflows require authorized environments and credentials; the walkthroughs and synthetic checks are not production validation.
+
+## What I’m exploring next
+
+### AI Upgrade Lab
+
+**Planned.** When a team corrects an AI’s mistakes, which lessons are worth carrying into the next model? I plan to give both models the same fresh cases, with and without the team’s checklist, and show where it helps and where it introduces new errors.
+
+### Future judge evaluation project
+
+**Research idea.** Two AI graders can agree and still be wrong. I’d like to compare their judgments with known answers to find out which mistakes both graders overlook.
 
 ## Recent research and writing
 
