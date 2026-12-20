@@ -26,15 +26,21 @@ Independent, non-peer-reviewed working paper, December 15, 2026. Simulation code
 
 ### [Which local model would you trust with a refund?](https://github.com/vladprosper/local-ai-benchmark)
 
-I tested **five local AI models on the same Mac**. Two models tied on refunds, but they passed on different questions. Qwen3.5 4B passed twice when a refund of 82 needed review. Ministral 3 3B passed twice when the same amount qualified for automatic approval.
+I tested **five local AI models on the same Mac**. A customer asks for an **$82 refund**. With a $70 limit, a director has to review it. With a $90 limit, it qualifies for automatic approval. Qwen3.5 4B passed twice on the first question. Ministral 3 3B passed twice on the second.
 
-[![Each circle represents one trial. Qwen3.5 9B passed all six reference trials and one invoice trial. Qwen3.5 4B and Ministral 3 3B each passed two refund trials under different limits.](https://github.com/vladprosper/local-ai-benchmark/blob/e366ec60c4d4e9bd6da8168170538ec23cdb27d5/examples/trials.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md)
+[![Each circle is one trial. Qwen3.5 9B passed all six reference trials. Qwen3.5 4B and Ministral 3 3B each passed two different refund trials. Dollar signs are illustrative.](https://github.com/vladprosper/local-ai-benchmark/blob/54f1dc84f62771b88f4415095984cbe73f720cc0/examples/trials.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md)
 
-**IBM’s Granite 4.1 3B** led my earlier Fieldbook 2.0 benchmark. Here it found the right bin, shelf, key number and source three times, each in under 0.4 seconds. [Why did all three miss the full pass?](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md#what-granite-got-right)
+### Where IBM Granite led
 
-Replay **75 recorded responses** to five synthetic tasks offline, or run the kit on your own questions with Ollama. Inspect the values, citations, format and timing separately.
+In my earlier Fieldbook 2.0 benchmark, **IBM’s Granite 4.1 3B** led overall and paired five of six facts with the right citations. The next closest model got three. I changed the tasks and scoring between studies, so the two charts answer different questions.
 
-[Try Local AI Benchmark](https://github.com/vladprosper/local-ai-benchmark) · [Compare results by job](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md) · [See the Mac architecture](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/mac-architecture.svg) · [Check the method](https://github.com/vladprosper/local-ai-benchmark/blob/main/METHOD.md)
+[![Fieldbook 2.0 results for all five models. Granite scored 66.7 out of 100 overall and correctly cited five of six facts.](https://github.com/vladprosper/local-ai-benchmark/blob/54f1dc84f62771b88f4415095984cbe73f720cc0/examples/fieldbook-2.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md#what-happened-when-i-changed-the-benchmark)
+
+In the newer test, Granite found the right bin, shelf, key number and source three times, each in under 0.4 seconds. [Why did all three miss the full pass?](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md#what-granite-got-right)
+
+Replay **75 recorded responses** from the Fieldbook 4.3 sample offline, or run your own questions with Ollama. Inspect the values, citations, format and timing separately.
+
+[Try Local AI Benchmark](https://github.com/vladprosper/local-ai-benchmark) · [Reproduce the benchmark](https://github.com/vladprosper/local-ai-benchmark/blob/main/REPRODUCING.md) · [Compare results by job](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md) · [See the Mac architecture](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/mac-architecture.svg) · [Check the method](https://github.com/vladprosper/local-ai-benchmark/blob/main/METHOD.md)
 
 ## Projects you can explore
 
