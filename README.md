@@ -22,6 +22,18 @@ In one designed 60-order fulfillment scenario, selective recovery dispatched **5
 
 Independent, non-peer-reviewed working paper, December 15, 2026. Simulation code is MIT-licensed; the paper and supporting research material remain copyrighted.
 
+## Featured project · Local AI Benchmark
+
+### [Which local model would you trust with a refund?](https://github.com/vladprosper/local-ai-benchmark)
+
+I tested **five local AI models on the same Mac**. Qwen3.5 9B passed all six reference trials. On the two refund questions, it missed at least one requirement in every trial.
+
+[![Five local models plotted by median response time and full passes. Gemma 4 E2B was fastest at 0.35 seconds. Qwen3.5 9B had the most full passes, seven of fifteen.](https://github.com/vladprosper/local-ai-benchmark/blob/2a362fcf070b6accbe1aa3c7f11bb6739b7b86cf/examples/model-plot.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md)
+
+Replay **75 recorded responses** to five synthetic tasks offline, or run the kit on your own questions with Ollama. Inspect the values, citations, format and timing separately.
+
+[Try Local AI Benchmark](https://github.com/vladprosper/local-ai-benchmark) · [Compare results by job](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md) · [See the Mac architecture](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/mac-architecture.svg) · [Check the method](https://github.com/vladprosper/local-ai-benchmark/blob/main/METHOD.md)
+
 ## Projects you can explore
 
 ### [Mission Control](https://github.com/vladprosper/mission-control-demo) — traceable AI-assisted work
@@ -35,6 +47,10 @@ A Python and SQLite utility for importing snapshots, detecting stale or missing 
 ### [WXO Bob Starter](https://github.com/vladprosper/wxo-bob-starter) — agent development and evaluation
 
 A project starter for IBM Bob and watsonx Orchestrate, with a guided agentic document-extraction workflow, synthetic evaluation cases, an offline checker for field-level errors and readiness checks that distinguish a running environment from one ready to execute a task.
+
+A synthetic bill shows why valid JSON can still be wrong. The sample response puts new charges in the total due field. Across six hand-built test responses, **33 of 36 fields matched, but only three cases passed**.
+
+[![Field-by-field evaluation of six synthetic cases. The three errors involve the total due, leading zeros and an instruction printed in the document.](https://github.com/vladprosper/wxo-bob-starter/blob/214adc9db89bf0571ae6fbd1a147e116c638e820/docs/extraction-check.svg?raw=true)](https://github.com/vladprosper/wxo-bob-starter/blob/main/docs/EVALUATION.md)
 
 [Build with Bob](https://github.com/vladprosper/wxo-bob-starter/blob/main/prompts/README.md) · [Evaluation kit](https://github.com/vladprosper/wxo-bob-starter/blob/main/docs/EVALUATION.md) · [Readiness guide](https://github.com/vladprosper/wxo-bob-starter/blob/main/docs/READINESS.md)
 
