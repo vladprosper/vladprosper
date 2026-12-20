@@ -24,19 +24,21 @@ Independent, non-peer-reviewed working paper, December 15, 2026. Simulation code
 
 ## Featured project · Local AI Benchmark
 
-### [Which local model would you trust with a refund?](https://github.com/vladprosper/local-ai-benchmark)
+### [Which local AI model fits the job?](https://github.com/vladprosper/local-ai-benchmark)
 
-I tested **five local AI models on the same Mac**. A customer asks for an **$82 refund**. With a $70 limit, a director has to review it. With a $90 limit, it qualifies for automatic approval. Qwen3.5 4B passed twice on the first question. Ministral 3 3B passed twice on the second.
+I tested **five local AI models on the same Mac**. Qwen3.5 9B passed all six reference trials and missed at least one requirement on every refund trial.
+
+The customer wants **$82** back. With a $70 limit, a director has to review the request. Qwen3.5 4B passed that test twice. With a $90 limit, the refund qualifies for automatic approval. Ministral 3 3B passed that one twice.
 
 [![Each circle is one trial. Qwen3.5 9B passed all six reference trials. Qwen3.5 4B and Ministral 3 3B each passed two different refund trials. Dollar signs are illustrative.](https://github.com/vladprosper/local-ai-benchmark/blob/54f1dc84f62771b88f4415095984cbe73f720cc0/examples/trials.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md)
 
-### Where IBM Granite led
+### Why I’d try IBM Granite first for cited research
 
-In my earlier Fieldbook 2.0 benchmark, **IBM’s Granite 4.1 3B** led overall and paired five of six facts with the right citations. The next closest model got three. I changed the tasks and scoring between studies, so the two charts answer different questions.
+In my earlier Fieldbook 2.0 benchmark, **Granite 4.1 3B paired 5 of 6 facts with the right citations**. Gemma came closest with 3. For writing, I’d start with Gemma or Qwen3.5 9B. Each scored 12/20 on the two writing tasks in that same test, ahead of Granite’s 10/20.
 
 [![Fieldbook 2.0 results for all five models. Granite scored 66.7 out of 100 overall and correctly cited five of six facts.](https://github.com/vladprosper/local-ai-benchmark/blob/54f1dc84f62771b88f4415095984cbe73f720cc0/examples/fieldbook-2.svg?raw=true)](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md#what-happened-when-i-changed-the-benchmark)
 
-In the newer test, Granite found the right bin, shelf, key number and source three times, each in under 0.4 seconds. [Why did all three miss the full pass?](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md#what-granite-got-right)
+The newer test used different tasks and scoring. When I asked where to find a rope, Granite gave me the right bin, shelf, key number and source three times, each in under 0.4 seconds. My software rejected all three replies because Granite used commas. [Compare all five models on that lookup](https://github.com/vladprosper/local-ai-benchmark/blob/main/examples/RESULTS.md#what-granite-got-right)
 
 Replay **75 recorded responses** from the Fieldbook 4.3 sample offline, or run your own questions with Ollama. Inspect the values, citations, format and timing separately.
 
