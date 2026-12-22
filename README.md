@@ -106,6 +106,16 @@ The offline utilities do not require model access. Live workflows require author
 
 **Research idea.** Two AI graders can agree and still be wrong. I’d like to compare their judgments with known answers to find out which mistakes both graders overlook.
 
+## Working papers on Zenodo
+
+I conducted these studies independently. None has been peer reviewed.
+
+| Question | Paper and evidence |
+| --- | --- |
+| Would I give the winner the job? | [When the Highest-Scoring AI Fails the Acceptance Test](https://doi.org/10.5281/zenodo.25528088) compares five models on 24 tasks. The public dashboard above uses five of those tasks. |
+| Would I keep the correction? | [Do AI Corrections Transfer?](https://doi.org/10.5281/zenodo.25528292) tests eight reminders on 40 new problems, separate from the refund exercise in AI Upgrade Lab. |
+| Which orders can proceed after a stop? | [Beyond the Kill Switch](https://doi.org/10.5281/zenodo.25528347) follows orders through approval, warehouse release and pickup in scripted simulations. |
+
 ## Recent research and writing
 
 In [The Sovereign AI Enterprise](https://thesovereignai.substack.com), I examine the operating, economic and strategic consequences of enterprise AI.
