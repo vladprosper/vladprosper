@@ -8,14 +8,13 @@ I explore how enterprises can delegate work to AI while keeping control of decis
 
 [LinkedIn](https://www.linkedin.com/in/vlads/) · [The Sovereign AI Enterprise](https://thesovereignai.substack.com) · [GitHub projects](https://github.com/vladprosper?tab=repositories)
 
-| Project | Enterprise question |
-| --- | --- |
-| [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab) | Which work can safely restart after an agent fails? |
-| [Local AI Benchmark](https://github.com/vladprosper/local-ai-benchmark) | Which model should I choose for this job? |
-| [AI Upgrade Lab](https://github.com/vladprosper/ai-upgrade-lab) | What happens to organizational experience when I upgrade? |
-| [WXO Bob Starter](https://github.com/vladprosper/wxo-bob-starter) | How do I build and evaluate a working enterprise agent? |
-| [Future judge evaluation project](#future-judge-evaluation-project) · *Research idea* | Can I trust the system evaluating my AI? |
-| [Mission Control](https://github.com/vladprosper/mission-control-demo) | How do I know which project updates are still current? |
+## Choose your question
+
+- **Which work can safely restart after an agent fails?** [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab)
+- **Which model can meet the requirements of this job?** [Local AI Benchmark](https://github.com/vladprosper/local-ai-benchmark)
+- **Which business decisions change when I replace a model?** [AI Upgrade Lab](https://github.com/vladprosper/ai-upgrade-lab)
+- **How do I build and test a document-extraction agent?** [WXO Bob Starter](https://github.com/vladprosper/wxo-bob-starter)
+- **Which project updates can I still rely on?** [Mission Control](https://github.com/vladprosper/mission-control-demo)
 
 ## Featured project · Agent Recovery Lab
 
@@ -120,6 +119,7 @@ I conducted these studies independently. None has been peer reviewed.
 
 In [The Sovereign AI Enterprise](https://thesovereignai.substack.com), I examine the operating, economic and strategic consequences of enterprise AI.
 
+- **[Is Your Company Learning the Wrong Lessons From AI?](https://thesovereignai.substack.com/p/is-your-company-learning-the-wrong)** — December 29, 2026. Do your corrections to past AI mistakes help the system make better decisions on unfamiliar work?
 - **[My 2027 Bet: China Will Upgrade More Factory Robots With AI Than the U.S.](https://thesovereignai.substack.com/p/my-2027-bet-china-will-upgrade-more)** — December 8, 2026. Why the AI race increasingly depends on turning intelligence into physical industrial capability.
 - **[When an AI Prototype Becomes Too Useful to Turn Off](https://thesovereignai.substack.com/p/when-an-ai-prototype-becomes-too)** — November 24, 2026. Who takes responsibility when an experiment becomes an operational dependency?
 - **[The Architecture Behind My AI Assisted Work](https://thesovereignai.substack.com/p/the-architecture-behind-my-ai-assisted)** — November 3, 2026. How I structure AI-assisted work around state, evidence, responsibility and human review. [Architecture article (Word)](https://github.com/vladprosper/vladprosper/blob/main/The%20Architecture%20Behind%20My%20AI%20Assisted%20Work.docx)
