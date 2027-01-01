@@ -18,7 +18,7 @@ I explore how enterprises can delegate work to AI while keeping control of decis
 
 ## Featured project · Agent Recovery Lab
 
-### [Beyond the Kill Switch: Which Work Can Restart?](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf)
+### [Beyond the Kill Switch: Which Work Can Restart?](https://doi.org/10.5281/zenodo.25863246)
 
 An AI agent has been stopped after issuing an unconfirmed warehouse instruction. Can the business safely continue processing other orders without retrying the original transaction or releasing its reservations?
 
@@ -26,9 +26,9 @@ In one designed 60-order fulfillment scenario, selective recovery dispatched **5
 
 [![Matched synthetic fulfillment outcomes](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/figures/fulfillment-outcomes.svg?raw=true)](https://github.com/vladprosper/agent-recovery-lab)
 
-[Read the working paper v0.4 (PDF)](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) · [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab) · [Reproduce the experiments](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/docs/reproduction.md) · [Claim-to-evidence register](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/docs/claim-evidence.md)
+[Read the revised working paper v0.6 (Zenodo)](https://doi.org/10.5281/zenodo.25863246) · [Original v0.4 PDF](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/paper/Beyond_the_Kill_Switch_Working_Paper_v0.4.pdf) · [Agent Recovery Lab](https://github.com/vladprosper/agent-recovery-lab) · [Reproduce the experiments](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/docs/reproduction.md) · [Claim-to-evidence register](https://github.com/vladprosper/agent-recovery-lab/blob/bb8886ee74be29e8ebe1abddc80b20818b4d5ea5/docs/claim-evidence.md)
 
-Independent, non-peer-reviewed working paper, December 15, 2026. Simulation code is MIT-licensed; the paper and supporting research material remain copyrighted.
+Independent, non-peer-reviewed working paper, first published December 15, 2026; revised January 1, 2027. Simulation code is MIT-licensed; the paper and supporting research material remain copyrighted.
 
 ## Featured project · Local AI Benchmark
 
@@ -111,9 +111,9 @@ I conducted these studies independently. None has been peer reviewed.
 
 | Question | Paper and evidence |
 | --- | --- |
-| Would I give the winner the job? | [When the Highest-Scoring AI Fails the Acceptance Test](https://doi.org/10.5281/zenodo.25528088) compares five models on 24 tasks. The public dashboard above uses five of those tasks. |
-| Would I keep the correction? | [Do AI Corrections Transfer?](https://doi.org/10.5281/zenodo.25528292) tests eight reminders on 40 new problems, separate from the refund exercise in AI Upgrade Lab. |
-| Which orders can proceed after a stop? | [Beyond the Kill Switch](https://doi.org/10.5281/zenodo.25528347) follows orders through approval, warehouse release and pickup in scripted simulations. |
+| Would I give the winner the job? | [When the Highest-Scoring AI Fails the Acceptance Test, v1.1](https://doi.org/10.5281/zenodo.25863272) ([v1.0](https://doi.org/10.5281/zenodo.25528088)) compares five models on 24 tasks. The public dashboard above uses five of those tasks. |
+| Would I keep the correction? | [Do AI Corrections Transfer?, v1.1](https://doi.org/10.5281/zenodo.25863271) ([v1.0](https://doi.org/10.5281/zenodo.25528292)) tests eight reminders on 40 new problems, separate from the refund exercise in AI Upgrade Lab. |
+| Which orders can proceed after a stop? | [Beyond the Kill Switch, v0.6](https://doi.org/10.5281/zenodo.25863246) ([v0.4](https://doi.org/10.5281/zenodo.25528347)) follows orders through approval, warehouse release and pickup in scripted simulations. |
 
 ## Recent research and writing
 
